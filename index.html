@@ -1,0 +1,470 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erdinç Oto Tamir | Edremit Oto Tamir ve Bakım · 2010'dan beri</title>
+<meta name="description" content="Edremit Hamidiye'de 2010'dan beri oto tamir ve bakım. Arıza tespiti, motor, enjektör, fren, rotil ve periyodik bakım. Google'da 5.0 puan. Randevu için hemen arayın.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Kalam:wght@700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"AutoRepair",
+  "name":"Erdinç Oto Tamir",
+  "foundingDate":"2010",
+  "telephone":"+905358162061",
+  "openingHours":"Mo-Sa 08:30-19:00",
+  "employee":[{"@type":"Person","name":"Hasan Erdinç Çolak"},{"@type":"Person","name":"Tamer Türker"}],
+  "address":{"@type":"PostalAddress","streetAddress":"Hamidiye, 575. Sk. No:20","postalCode":"10300","addressLocality":"Edremit","addressRegion":"Balıkesir","addressCountry":"TR"},
+  "geo":{"@type":"GeoCoordinates","latitude":39.5987455,"longitude":27.0021198},
+  "hasMap":"https://maps.google.com/?cid=14103937270087126838",
+  "areaServed":["Edremit","Akçay","Zeytinli","Altınoluk","Güre"]
+}
+</script>
+<style>
+  :root{
+    /* Ana renk: kırmızı · ikinci renk: antrasit */
+    --red:#c62828; --red-d:#8e1b1b; --red-l:#fdecec;
+    --dark:#2b2d31; --dark-d:#111214;
+    --bg:#ffffff; --soft:#f7f5f0; --ink:#1d2433; --muted:#5b6475; --line:#e6e2d9;
+    --r:16px;
+    --font:Nunito,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+    --hand:Kalam,"Segoe Print","Comic Sans MS",cursive;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--font);padding-bottom:76px;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+  .ph{background:#fff4cc;border:1px dashed #e0a800;border-radius:4px;padding:0 4px}
+  h1,h2,h3{margin:0;line-height:1.15;font-weight:900;letter-spacing:-.3px}
+  .hand{font-family:var(--hand);font-weight:700}
+
+  /* Üst telefon bandı */
+  .topbar{background:var(--red);color:#fff;text-align:center;font-weight:800;font-size:17px;padding:8px 16px}
+  .topbar small{font-weight:600;opacity:.85;font-size:14px;margin-left:6px}
+
+  /* Header */
+  header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:70px}
+  .logo{display:flex;align-items:center;gap:12px}
+  .logo-svg{height:58px;width:auto;flex:none}
+  .tagline{display:none;font-family:var(--hand);font-weight:700;font-size:19px;color:var(--red);line-height:1.05}
+  nav{display:none;gap:20px;font-weight:700;font-size:15px;color:var(--muted)}
+  nav a:hover{color:var(--red)}
+  .head-btn{display:none;background:var(--red);color:#fff;font-weight:800;padding:10px 18px;border-radius:999px}
+
+  /* Hero */
+  .hero{position:relative;background:linear-gradient(160deg,var(--red) 0%,var(--red-d) 100%);color:#fff;overflow:hidden;padding:30px 0 34px}
+  .hero:after{content:"";position:absolute;right:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%)}
+  .hero .wrap{position:relative;z-index:1}
+  .hero .hand{font-size:clamp(38px,10.5vw,62px);line-height:1.1;display:block;margin:0 0 10px -2px;transform:rotate(-2deg);transform-origin:left bottom;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+  .hero h1{font-size:clamp(32px,8vw,54px)}
+  .hero p{font-size:17px;color:#ffe9e9;margin:12px 0 16px;max-width:600px}
+  .trust{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;margin-bottom:18px}
+  .btn{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:18px;border-radius:999px;padding:15px 24px;transition:.2s}
+  .btn-dark{background:var(--dark);color:#fff;box-shadow:0 6px 0 var(--dark-d)}
+  .btn-dark:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--dark-d)}
+  .btn-ghost{border:2px solid rgba(255,255,255,.55);color:#fff;margin-top:12px;font-size:16px}
+  .hero-note{margin-top:14px;font-size:14px;color:#ffd0d0;text-align:center}
+
+  section{padding:36px 0}
+  .soft{background:var(--soft)}
+  .sec-title{margin-bottom:18px}
+  .sec-title .hand{font-size:21px;color:var(--red);display:block;line-height:1}
+  .sec-title h2{font-size:clamp(26px,6.5vw,38px)}
+  .sec-title p{color:var(--muted);margin:6px 0 0}
+  .center{text-align:center}
+
+  /* Markalar */
+  .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+  .brand{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 6px 10px;display:flex;flex-direction:column;align-items:center;gap:8px;transition:.2s}
+  .brand:hover{border-color:var(--red);transform:translateY(-2px)}
+  .brand img,.brand svg{width:40px;height:40px;object-fit:contain}
+  .brand span{font-size:13px;font-weight:800;color:var(--ink)}
+  .brands-note{font-size:13px;color:var(--muted);margin-top:10px}
+
+  /* Yorumlar */
+  .rv-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+  .g-card{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px}
+  .g-card b{font-size:36px;line-height:1;color:var(--ink)}
+  .g-card .st{color:#f5a623;letter-spacing:2px;font-size:18px;line-height:1}
+  .g-card small{color:var(--muted);font-weight:700}
+  .g-logo{font-weight:900;font-size:18px}
+  .g-logo i{font-style:normal}
+  .rv-grid{display:grid;gap:12px}
+  .rv{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+  .rv .who{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+  .av{width:38px;height:38px;border-radius:50%;color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;flex:none}
+  .rv b{display:block;line-height:1.2}
+  .rv small{color:var(--muted);font-size:12px}
+  .rv .st{color:#f5a623;letter-spacing:2px;font-size:14px}
+  .rv p{margin:6px 0 0;color:#39404f}
+  .rv .tr{display:block;font-size:12px;color:var(--muted);margin-top:6px;font-style:italic}
+  .rv details{margin-top:6px}
+  .rv summary{cursor:pointer;color:var(--red);font-weight:800;font-size:14px}
+  .rv-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+  .pill-btn{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--dark);border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px}
+  .pill-btn.red{background:var(--red);border-color:var(--red);color:#fff}
+
+  /* Söz kutusu */
+  .promise-box{border:3px dashed var(--red);border-radius:20px;padding:20px 18px;background:var(--red-l);display:grid;gap:12px}
+  .promise-box .hand{font-size:21px;color:var(--red)}
+  .promise-box h2{font-size:clamp(24px,6vw,34px);color:var(--red)}
+  .promise-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+  .promise-list li{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:12px;padding:10px 12px;font-weight:700}
+  .tick{flex:none;width:24px;height:24px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;margin-top:1px}
+  .promise-list span{display:block;font-weight:600;color:var(--muted);font-size:14px}
+
+  /* Hizmetler */
+  .svc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .svc a{background:#fff;border:2px solid var(--line);border-radius:14px;padding:14px 10px;display:flex;gap:10px;align-items:center;font-weight:800;font-size:15px;line-height:1.2;transition:.2s}
+  .svc a:hover{border-color:var(--red)}
+  .svc .ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--red-l);color:var(--red);display:flex;align-items:center;justify-content:center}
+  .svc .ic svg{width:22px;height:22px}
+  .svc small{display:block;font-weight:600;color:var(--muted);font-size:12px;margin-top:2px}
+
+  /* SSS */
+  .faq-wrap{display:grid;gap:22px}
+  .faq-group h3{font-size:18px;color:var(--red);margin:0 0 10px;display:flex;align-items:center;gap:8px}
+  .faq-group h3:before{content:"";width:18px;height:3px;background:var(--red);border-radius:2px}
+  details.q{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:8px;transition:border-color .2s}
+  details.q[open]{border-color:var(--red);box-shadow:0 6px 18px -12px rgba(198,40,40,.5)}
+  details.q summary{cursor:pointer;font-weight:800;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
+  details.q summary::-webkit-details-marker{display:none}
+  details.q summary:after{content:"+";flex:none;width:26px;height:26px;border-radius:50%;background:var(--red-l);color:var(--red);font-weight:900;display:flex;align-items:center;justify-content:center;line-height:1}
+  details.q[open] summary:after{content:"–";background:var(--red);color:#fff}
+  details.q p{color:var(--muted);margin:10px 0 0}
+  .faq-cta{margin-top:14px;background:var(--dark);color:#fff;border-radius:16px;padding:16px 18px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+  .faq-cta b{font-size:17px}
+  .faq-cta a{background:var(--red);border-radius:999px;padding:10px 18px;font-weight:900}
+
+  /* Yerel + Usta */
+  .local p{color:var(--muted);margin:0}
+  .areas{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .areas span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
+  .usta{display:flex;gap:16px;align-items:center;margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
+  .usta-ph{flex:none;width:84px;height:84px;border-radius:50%;background:var(--red-l);color:var(--red);display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:800;padding:8px}
+  .usta p{margin:4px 0 0;color:var(--muted);font-size:15px}
+  .usta-grid{display:grid;gap:12px;margin-top:10px}
+  .usta-grid .usta{margin-top:0}
+  .usta-tel{display:inline-block;margin-top:4px;color:var(--red);font-weight:800;font-size:15px}
+  @media (min-width:780px){.usta-grid{grid-template-columns:1fr 1fr}}
+
+  /* İletişim */
+  .contact{display:grid;gap:14px}
+  .c-card{background:var(--red);color:#fff;border-radius:20px;padding:22px 20px}
+  .c-card h2{font-size:clamp(26px,6.5vw,34px)}
+  .c-card .hand{font-size:21px;color:#fff;line-height:1}
+  .c-row{display:flex;gap:12px;margin-top:12px;align-items:flex-start}
+  .c-row .k{font-size:20px}
+  .c-row b{display:block}
+  .c-row span{color:#ffe0e0;font-size:15px}
+  .c-card .btn{margin-top:16px}
+  .map{border-radius:20px;overflow:hidden;border:1px solid var(--line);min-height:280px}
+  .map iframe{border:0;width:100%;height:100%;min-height:280px;display:block}
+  /* Harita tam dükkan koordinatına ortalı; ortaya kendi iğnemizi koyuyoruz */
+  .map{position:relative}
+  .map:after{content:"";position:absolute;left:50%;top:50%;width:30px;height:30px;margin:-30px 0 0 -15px;border-radius:50% 50% 50% 0;background:var(--red);transform:rotate(-45deg);border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.35);pointer-events:none}
+
+  footer{background:var(--dark);color:#c9cbd1;text-align:center;padding:22px 16px;font-size:14px;margin-top:36px}
+  footer .hand{color:#fff;font-size:20px;display:block}
+
+  /* Mobil alt bar */
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:9px 12px calc(9px + env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;gap:8px;box-shadow:0 -6px 20px -12px rgba(0,0,0,.25)}
+  .bar a{display:flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:900}
+  .bar .call{background:var(--red);color:#fff;padding:13px;font-size:18px}
+  .bar .loc{background:var(--dark);color:#fff;padding:13px 18px;font-size:15px}
+
+  .fade{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+  .fade.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.fade{opacity:1;transform:none;transition:none}}
+
+  @media (min-width:780px){
+    body{padding-bottom:0}
+    .bar{display:none}
+    nav,.head-btn{display:flex}
+    .tagline{display:block}
+    .hero{padding:56px 0 60px}
+    .hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+    .hero-actions{display:flex;gap:12px}
+    .hero-actions .btn{flex:1}
+    .btn-ghost{margin-top:0}
+    .hero-note{text-align:left}
+    .brands{grid-template-columns:repeat(7,1fr)}
+    .rv-grid{grid-template-columns:1fr 1fr}
+    .promise-box{grid-template-columns:1fr 1.4fr;align-items:center;padding:28px}
+    .promise-list{grid-template-columns:1fr}
+    .svc{grid-template-columns:repeat(4,1fr)}
+    .faq-wrap{grid-template-columns:1fr 1fr;gap:28px}
+    .contact{grid-template-columns:1fr 1.3fr}
+    section{padding:48px 0}
+  }
+  /* Hero yorum kartları: telefonda ilk kart, masaüstünde iki kart */
+  .hero-reviews{display:grid;gap:14px;margin-top:22px}
+  .hero-review{background:#fff;color:var(--ink);border-radius:16px;padding:14px 16px;box-shadow:0 16px 32px -18px rgba(0,0,0,.5)}
+  .hero-review .st{color:#f5a623;letter-spacing:2px;font-size:14px}
+  .hero-review p{margin:6px 0 8px;color:#39404f;font-size:15px}
+  .hero-review small{color:var(--muted);font-weight:700;font-size:13px}
+  .hero-review.second{display:none}
+  /* Telefonda başlıktaki arama düğmesi */
+  .head-call-m{display:flex;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;align-items:center;justify-content:center;font-size:20px;box-shadow:0 4px 0 var(--red-d)}
+  @media (min-width:780px){
+    .head-call-m{display:none}
+    .hero-reviews{margin-top:0}
+    .hero-review{padding:18px 20px;border-radius:18px;transform:rotate(1.5deg)}
+    .hero-review p{font-size:16px}
+    .hero-review.second{display:block;transform:rotate(-1.5deg);margin-left:28px}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><a href="tel:+905358162061">📞 0535 816 20 61</a><small>· Randevu için arayın</small></div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#">
+      <svg class="logo-svg" viewBox="0 0 240 120" role="img" aria-label="Erdinç Oto logosu">
+        <ellipse cx="120" cy="60" rx="116" ry="56" fill="#c62828"/>
+        <ellipse cx="120" cy="60" rx="109" ry="49" fill="none" stroke="#fff" stroke-width="2.5"/>
+        <text x="120" y="46" text-anchor="middle" fill="#fff" font-family="Nunito,Arial Black,sans-serif" font-weight="900" font-size="32" letter-spacing="2">ERDİNÇ</text>
+        <path d="M44 88 Q44 77 57 75 L78 72 Q92 57 112 55 L138 55 Q156 57 170 72 L184 74 Q196 76 196 88" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M89 71 Q99 61 113 60 L136 60 Q150 62 159 71 Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M124 60 V71" stroke="#fff" stroke-width="2.5"/>
+        <path d="M44 88 H73 A15 15 0 0 1 103 88 M137 88 A15 15 0 0 1 167 88 H196" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="88" cy="92" r="11" fill="none" stroke="#2b2d31" stroke-width="5.5"/>
+        <circle cx="152" cy="92" r="11" fill="none" stroke="#2b2d31" stroke-width="5.5"/>
+        <text x="120" y="106" text-anchor="middle" fill="#2b2d31" stroke="#fff" stroke-width="2.5" paint-order="stroke" font-family="Nunito,Arial Black,sans-serif" font-weight="900" font-size="36">T</text>
+      </svg>
+      <span class="tagline">Arabanız mı nazlandı?<br>Erdinç'e getirin!</span>
+    </a>
+    <nav><a href="#markalar">Markalar</a><a href="#yorumlar">Yorumlar</a><a href="#hizmetler">Hizmetler</a><a href="#sss">SSS</a><a href="#iletisim">İletişim</a></nav>
+    <a class="head-btn" href="tel:+905358162061">Hemen ara</a>
+    <a class="head-call-m" href="tel:+905358162061" aria-label="Hemen ara">📞</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="hand">Arabanız mı nazlandı?</span>
+      <h1>Nazını biz çekeriz.<br>Edremit'in ustası 2010'dan beri.</h1>
+      <p>Hamidiye'deki atölyemizde arızayı önce cihazla ve kulakla buluyor, sonra tamir ediyoruz.</p>
+      <div class="trust"><span style="color:#ffd76a;letter-spacing:2px">★★★★★</span> 5,0 · Google'da 7 yorum</div>
+      <div class="hero-actions">
+        <a class="btn btn-dark" href="tel:+905358162061">📞 Randevu için ara</a>
+        <a class="btn btn-ghost" href="#yorumlar">Yorumları oku</a>
+      </div>
+      <div class="hero-note">Pazartesi–Cumartesi 08:30–19:00 · Pazar kapalı</div>
+    </div>
+    <div class="hero-reviews">
+      <div class="hero-review">
+        <div class="st">★★★★★</div>
+        <p>“Nissan Juke'ta motor arıza ışığı yanıyordu. OBD cihazıyla arıza tespit edildi, enjektör bakımı ve tamiri yapıldı. İlgi ve alaka çok iyiydi.”</p>
+        <small>Yakup S. · Google yorumu</small>
+      </div>
+      <div class="hero-review second">
+        <div class="st">★★★★★</div>
+        <p>“İlgili ve alanında uzman, tecrübeli ustalar. Seviye ve kalite olarak kesinlikle tavsiye ederim.”</p>
+        <small>Çağlayan Ç. · Google yorumu</small>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MARKALAR -->
+<section id="markalar">
+  <div class="wrap">
+    <div class="sec-title center fade">
+      <span class="hand">Hangi araçlara bakıyoruz?</span>
+      <h2>Bu markaları iyi tanırız</h2>
+    </div>
+    <div class="brands fade">
+      <div class="brand"><img src="https://cdn.simpleicons.org/renault/1d2433" alt="Renault logosu" loading="lazy"><span>Renault</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/nissan" alt="Nissan logosu" loading="lazy"><span>Nissan</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/volkswagen" alt="Volkswagen logosu" loading="lazy"><span>Volkswagen</span></div>
+      <div class="brand">
+        <svg viewBox="0 0 100 100" role="img" aria-label="Mercedes-Benz logosu"><circle cx="50" cy="50" r="45" fill="none" stroke="#1d1d1f" stroke-width="6"/><path d="M50 8 L56 48 L50 52 L44 48 Z M50 52 L86 72 L84 78 L47 57 Z M50 52 L14 72 L16 78 L53 57 Z" fill="#1d1d1f"/></svg>
+        <span>Mercedes</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/bmw" alt="BMW logosu" loading="lazy"><span>BMW</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/audi" alt="Audi logosu" loading="lazy"><span>Audi</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/skoda" alt="Škoda logosu" loading="lazy"><span>Skoda</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/dacia" alt="Dacia logosu" loading="lazy"><span>Dacia</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/fiat" alt="Fiat logosu" loading="lazy"><span>Fiat</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/ford" alt="Ford logosu" loading="lazy"><span>Ford</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/opel/1d2433" alt="Opel logosu" loading="lazy"><span>Opel</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/peugeot" alt="Peugeot logosu" loading="lazy"><span>Peugeot</span></div>
+      <div class="brand"><img src="https://cdn.simpleicons.org/suzuki" alt="Suzuki logosu" loading="lazy"><span>Suzuki</span></div>
+      <div class="brand" style="border-style:dashed"><svg viewBox="0 0 24 24" fill="none" stroke="#c62828" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg><span>Diğerleri: arayın</span></div>
+    </div>
+    <a class="faq-cta fade" href="tel:+905358162061" style="margin-top:14px"><b>Aracınızın markası listede yok mu? Erdinç Usta'ya sorun.</b><span style="background:var(--red);border-radius:999px;padding:10px 18px;font-weight:900">📞 0535 816 20 61</span></a>
+    <p class="brands-note center">Logolar ilgili markaların tescilli markalarıdır; yalnızca hangi araçlara baktığımızı göstermek için kullanılmıştır. Yetkili servis değiliz.</p>
+  </div>
+</section>
+
+<!-- YORUMLAR -->
+<section id="yorumlar" class="soft">
+  <div class="wrap">
+    <div class="rv-top fade">
+      <div class="sec-title" style="margin:0">
+        <span class="hand">Bizi bir de onlardan dinleyin</span>
+        <h2>Google yorumları</h2>
+      </div>
+      <div class="g-card">
+        <b>5,0</b>
+        <div><div class="st">★★★★★</div><small><span class="g-logo"><i style="color:#4285F4">G</i><i style="color:#EA4335">o</i><i style="color:#FBBC05">o</i><i style="color:#4285F4">g</i><i style="color:#34A853">l</i><i style="color:#EA4335">e</i></span> · 7 yorum</small></div>
+      </div>
+    </div>
+    <div class="rv-grid">
+      <div class="rv fade">
+        <div class="who"><span class="av" style="background:#5c6bc0">Y</span><div><b>Yakup S.</b><small>Yerel Rehber</small></div><span class="st" style="margin-left:auto">★★★★★</span></div>
+        <p>“Arkadaşımın Nissan Juke'unda motor arıza ışığı yanıyordu. Araç OBD cihazına bağlanıp arıza tespit edildi, enjektör bakımı ve tamiri yapıldı, ardından km bakımı da yapıldı. İlgi ve alaka çok iyiydi.”</p>
+        <details><summary>Devamını oku</summary>
+          <p>“Kendi aracım Honda Civic'in ön rotillerini de değiştirdik. Arkadaşımın Toyota Corolla'sını motordan gelen tıkırtı nedeniyle getirdik. Motora bakar bakmaz manifoltta çatlak olduğunu tespit etti; manifoltu söküp kaynağa gönderdi, oksijen sensörü ve motor temizliği yaparak arızayı giderdi. Başka ustalar sesin zincirden geldiğini söylemişti. Fiyatlar gayet makul, ustaya ve kalfalara teşekkürler.”</p>
+        </details>
+      </div>
+      <div class="rv fade">
+        <div class="who"><span class="av" style="background:#ef6c00">Ç</span><div><b>Çağlayan Ç.</b><small>Google yorumu</small></div><span class="st" style="margin-left:auto">★★★★★</span></div>
+        <p>“İlgili ve alanında uzman, tecrübeli ustalar. Seviye ve kalite olarak kesinlikle tavsiye ederim.”</p>
+      </div>
+      <div class="rv fade">
+        <div class="who"><span class="av" style="background:#8d6e63">Y</span><div><b>Yunus P.</b><small>Yerel Rehber</small></div><span class="st" style="margin-left:auto">★★★★★</span></div>
+        <p>“Ustalığına güvenebilirsiniz.”</p>
+      </div>
+      <div class="rv fade">
+        <div class="who"><span class="av" style="background:#26a69a">U</span><div><b>Ursula K.</b><small>Almanca'dan çeviri</small></div><span class="st" style="margin-left:auto">★★★★★</span></div>
+        <p>“Karavanımızın tekerlek yatağının hızlı ve profesyonel bir şekilde değiştirilmesi için teşekkür ederiz. Çok iyi bir atölye ve son derece güler yüzlü bir sahibi var.”</p>
+        <span class="tr">Google tarafından çevrildi</span>
+      </div>
+    </div>
+    <div class="rv-actions fade">
+      <a class="pill-btn" href="https://maps.google.com/?cid=14103937270087126838" target="_blank" rel="noopener">Tüm yorumları Google'da gör →</a>
+      <a class="pill-btn red" href="https://maps.google.com/?cid=14103937270087126838" target="_blank" rel="noopener">★ Siz de yorum yazın</a>
+    </div>
+  </div>
+</section>
+
+<!-- SÖZ -->
+<section>
+  <div class="wrap">
+    <div class="promise-box fade">
+      <div>
+        <span class="hand">Atölyemizin sözü</span>
+        <h2>Önce teşhis,<br>sonra tamir.</h2>
+      </div>
+      <ul class="promise-list">
+        <li><span class="tick">✓</span><div>Cihazla teşhis<span>OBD ile arıza okuma, tahminle parça değiştirmek yok.</span></div></li>
+        <li><span class="tick">✓</span><div>2010'dan beri aynı yerde<span>16 yıldır Edremit Hamidiye'de.</span></div></li>
+        <li><span class="tick">✓</span><div>13 markaya bakıyoruz<span>Renault ve Nissan'dan BMW ve Mercedes'e.</span></div></li>      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- HİZMETLER -->
+<section id="hizmetler" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-title center fade">
+      <span class="hand">Neresi ağrıyor?</span>
+      <h2>Hizmetlerimiz</h2>
+      <p>Bir hizmete dokunun, bizi doğrudan arasın.</p>
+    </div>
+    <div class="svc">
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 10h2l1.5-2 2 4 1.5-2H17"/></svg></span><div>Arıza tespiti<small>OBD, motor arıza ışığı</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="7" width="14" height="10" rx="2"/><path d="M18 10h3v4h-3M8 7V4h6v3"/></svg></span><div>Motor onarımı<small>Tıkırtı, manifold, conta</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 3h4v5l3 3v4H7v-4l3-3z"/><path d="M12 15v6"/></svg></span><div>Enjektör<small>Bakım ve tamir</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.7c3 3.6 6 7 6 10.3a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.3z"/></svg></span><div>Periyodik bakım<small>Yağ, filtre, kontrol</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></span><div>Fren<small>Balata, disk, hidrolik</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v4M12 17v4M8 7h8l-1 10H9z"/></svg></span><div>Rotil & süspansiyon<small>Ön takım, amortisör</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></span><div>Tekerlek rulmanı<small>Ses, boşluk, değişim</small></div></a>
+      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div>Elektrik & akü<small>Marş, şarj, sensör</small></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- SSS -->
+<section id="sss" class="soft">
+  <div class="wrap">
+    <div class="sec-title center fade">
+      <span class="hand">Aklınıza takılan</span>
+      <h2>Sık sorulan sorular</h2>
+      <p>Bulamadığınız bir soru mu var? Arayın, telefonda cevaplayalım.</p>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-group fade">
+        <h3>Randevu ve genel</h3>
+        <details class="q" open><summary>Edremit'te randevuyu nasıl alırım?</summary><p>Bizi arayın; aracınızın marka-modelini ve şikâyetinizi söyleyin, size uygun saati verelim.</p></details>
+        <details class="q"><summary>Hangi marka araçlara bakıyorsunuz?</summary><p>Volkswagen, Mercedes, BMW, Audi, Skoda, Renault, Dacia, Fiat, Ford, Opel, Peugeot, Nissan ve Suzuki başta olmak üzere binek araçlara bakıyoruz. Listede olmayan bir marka için arayıp sorabilirsiniz.</p></details>
+        <details class="q"><summary>Orijinal parça mı kullanıyorsunuz?</summary><p>Tercih sizin. İsterseniz orijinal, isterseniz muadil parça kullanıyoruz; iki seçeneği de baştan söylüyoruz.</p></details>
+        <details class="q"><summary>Aracımı aynı gün teslim alabilir miyim?</summary><p>İşin büyüklüğüne ve parçanın bulunmasına bağlı; kesin süreyi teşhisten sonra söylüyoruz. Periyodik bakım ortalama 1-2 saat sürer.</p></details>
+      </div>
+      <div class="faq-group fade">
+        <h3>Arıza ve bakım</h3>
+        <details class="q"><summary>Motor arıza lambası yandı, araba kullanılır mı?</summary><p>Lamba yanıp sönüyorsa ya da araç çekişten düştüyse durun ve bizi arayın. Sabit yanıyorsa kısa sürede OBD cihazıyla arıza okuması yaptırın. Sebep basit bir sensörden enjektöre kadar çok şey olabilir.</p></details>
+        <details class="q"><summary>Motordan tıkırtı geliyor, ne yapmalıyım?</summary><p>Tahminle parça değiştirmeyin. Ses zincir, supap, manifold ya da enjektörden gelebilir. Getirin, dinleyip doğru yeri bulalım; yanlış teşhis gereksiz masraf demektir.</p></details>
+        <details class="q"><summary>Periyodik bakım ne zaman yapılmalı?</summary><p>Çoğu binek araçta 10-15 bin km'de bir ya da kilometre dolmasa bile yılda bir. Aracınızın kesin aralığı kullanım kılavuzunda yazar; plakanızı söyleyin, birlikte bakalım.</p></details>
+        <details class="q"><summary>Fren balatasının bittiğini nasıl anlarım?</summary><p>Frenlerken gelen cızırtı ya da metal sürtme sesi, pedalın titremesi, aracın bir tarafa çekmesi ya da gösterge uyarısı. Bunlardan biri varsa beklemeden kontrol ettirin.</p></details>
+        <details class="q"><summary>Ön takımdan ses geliyor, rotil mi?</summary><p>Çukurda ya da direksiyon çevirirken gelen tıklama rotil, salıncak burcu ya da rot başından olabilir. Lifte kaldırıp kontrol ederek söylüyoruz.</p></details>
+        <details class="q"><summary>Tatile çıkmadan önce neye baktırmalıyım?</summary><p>Yağ ve sıvılar, fren, lastikler, soğutma sistemi, akü ve klima. Yaz trafiğinde Akçay–Altınoluk yoluna çıkmadan önce kısa bir kontrol sürprizleri önler.</p></details>
+      </div>
+    </div>
+    <div class="faq-cta fade"><b>Sorunuzun cevabı burada yok mu?</b><a href="tel:+905358162061">📞 Ustaya sorun</a></div>
+  </div>
+</section>
+
+<!-- YEREL + USTA -->
+<section class="local">
+  <div class="wrap">
+    <div class="sec-title fade"><h2 style="font-size:clamp(22px,5.5vw,30px)">Edremit'te güvenilir oto tamir ve bakım</h2></div>
+    <p class="fade">Erdinç Oto Tamir, 2010'dan beri Edremit Hamidiye'de sürücülere oto tamir ve bakım hizmeti veriyor. OBD cihazıyla arıza tespiti, motor ve enjektör onarımı, fren, rotil ve süspansiyon, tekerlek rulmanı ve periyodik bakım işlerinde aracınızı önce dinliyor, sonra tamir ediyoruz. Edremit merkezin yanı sıra Akçay, Zeytinli, Güre ve Altınoluk'tan gelen sürücülere de hizmet veriyoruz.</p>
+    <div class="areas fade"><span>Edremit merkez</span><span>Hamidiye</span><span>Akçay</span><span>Zeytinli</span><span>Güre</span><span>Altınoluk</span></div>
+    <div class="sec-title fade" style="margin:24px 0 0"><span class="hand">Ustalarımızla tanışın</span></div>
+    <div class="usta-grid">
+      <div class="usta fade">
+        <div class="usta-ph">Usta fotoğrafı</div>
+        <div><b>Hasan Erdinç Çolak</b><a class="usta-tel" href="tel:+905358162061">📞 0535 816 20 61</a><p class="ph">[Ustanın kendi ağzından 1-2 cümle: mesleğe nasıl başladı, işinde neye önem veriyor.]</p></div>
+      </div>
+      <div class="usta fade">
+        <div class="usta-ph">Usta fotoğrafı</div>
+        <div><b>Tamer Türker</b><a class="usta-tel" href="tel:+905445248252">📞 0544 524 82 52</a><p class="ph">[Ustanın kendi ağzından 1-2 cümle: mesleğe nasıl başladı, işinde neye önem veriyor.]</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- İLETİŞİM -->
+<section id="iletisim" style="padding-top:0">
+  <div class="wrap contact">
+    <div class="c-card fade">
+      <span class="hand">Yolunuz düşsün</span>
+      <h2>Bize ulaşın</h2>
+      <div class="c-row"><span class="k">📍</span><div><b>Hamidiye, 575. Sk. No:20</b><span>10300 Edremit / Balıkesir</span></div></div>
+      <div class="c-row"><span class="k">📞</span><div><b><a href="tel:+905358162061">0535 816 20 61</a></b><span>Hasan Erdinç Çolak · randevu için arayın</span></div></div>
+      <div class="c-row"><span class="k">📞</span><div><b><a href="tel:+905445248252">0544 524 82 52</a></b><span>Tamer Türker</span></div></div>
+      <div class="c-row"><span class="k">🕘</span><div><b>Pazartesi–Cumartesi 08:30–19:00</b><span>Pazar kapalı</span></div></div>
+      <a class="btn btn-dark" href="tel:+905358162061">📞 Hemen ara</a>
+      <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=39.5987455,27.0021198" target="_blank" rel="noopener">📍 Yol tarifi al</a>
+    </div>
+    <div class="map fade"><iframe title="Erdinç Oto Tamir konumu" src="https://www.google.com/maps?q=39.5987455,27.0021198&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+<footer>
+  <span class="hand">Arabanız mı nazlandı? Erdinç'e getirin!</span>
+  © Erdinç Oto Tamir · 2010'dan beri · Hamidiye, 575. Sk. No:20, Edremit / Balıkesir
+</footer>
+
+<div class="bar">
+  <a class="call" href="tel:+905358162061">📞 Hemen ara</a>
+  <a class="loc" href="https://www.google.com/maps/dir/?api=1&destination=39.5987455,27.0021198" target="_blank" rel="noopener">📍 Yol tarifi</a>
+</div>
+
+<script>
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.08});
+  document.querySelectorAll('.fade').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
