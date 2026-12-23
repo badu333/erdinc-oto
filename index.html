@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Erdinç Oto Tamir | Edremit Oto Tamir ve Bakım · 2010'dan beri</title>
-<meta name="description" content="Edremit Hamidiye'de 2010'dan beri oto tamir ve bakım. Arıza tespiti, motor, enjektör, fren, rotil ve periyodik bakım. Google'da 5.0 puan. Randevu için hemen arayın.">
+<title>Erdinç Oto Tamir | Edremit Oto Tamir ve Bakım · 1989'dan beri</title>
+<meta name="description" content="Edremit Hamidiye'de 1989'dan beri oto tamir ve bakım. Arıza tespiti, motor, enjektör, fren, rotil ve periyodik bakım. Google'da 5.0 puan. Randevu için hemen arayın.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Kalam:wght@700&display=swap" rel="stylesheet">
@@ -13,14 +13,14 @@
   "@context":"https://schema.org",
   "@type":"AutoRepair",
   "name":"Erdinç Oto Tamir",
-  "foundingDate":"2010",
+  "foundingDate":"1989",
   "telephone":"+905358162061",
   "openingHours":"Mo-Sa 08:30-19:00",
-  "employee":[{"@type":"Person","name":"Hasan Erdinç Çolak"},{"@type":"Person","name":"Tamer Türker"}],
+  "employee":[{"@type":"Person","name":"Hasan Erdinç"},{"@type":"Person","name":"Tamer"}],
   "address":{"@type":"PostalAddress","streetAddress":"Hamidiye, 575. Sk. No:20","postalCode":"10300","addressLocality":"Edremit","addressRegion":"Balıkesir","addressCountry":"TR"},
   "geo":{"@type":"GeoCoordinates","latitude":39.5987455,"longitude":27.0021198},
   "hasMap":"https://maps.google.com/?cid=14103937270087126838",
-  "areaServed":["Edremit","Akçay","Zeytinli","Altınoluk","Güre"]
+  "areaServed":["Edremit","Akçay","Zeytinli","Altınoluk","Güre","Ayvalık"]
 }
 </script>
 <style>
@@ -127,6 +127,30 @@
   .svc .ic svg{width:22px;height:22px}
   .svc small{display:block;font-weight:600;color:var(--muted);font-size:12px;margin-top:2px}
 
+  /* Açılır hizmet kartları */
+  .svc2{display:grid;gap:10px}
+  .si{background:#fff;border:2px solid var(--line);border-radius:14px;transition:border-color .2s}
+  .si[open]{border-color:var(--red)}
+  .si summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 14px;font-weight:800;font-size:16px;line-height:1.2}
+  .si summary::-webkit-details-marker{display:none}
+  .si summary:after{content:"+";margin-left:auto;flex:none;width:26px;height:26px;border-radius:50%;background:var(--red-l);color:var(--red);font-weight:900;display:flex;align-items:center;justify-content:center}
+  .si[open] summary:after{content:"–";background:var(--red);color:#fff}
+  .si .ic{flex:none;width:40px;height:40px;border-radius:50%;background:var(--red-l);color:var(--red);display:flex;align-items:center;justify-content:center}
+  .si .ic svg{width:22px;height:22px}
+  .si .st2 small{display:block;font-weight:600;color:var(--muted);font-size:12px;margin-top:2px}
+  .si-body{padding:0 16px 14px 66px;font-size:15px}
+  .si-body b{font-size:14px;color:var(--ink)}
+  .si-body ul{margin:6px 0 12px;padding-left:18px;color:var(--muted)}
+  .si-body li{margin:2px 0}
+  .si-call{display:inline-flex;background:var(--red);color:#fff;font-weight:900;border-radius:999px;padding:9px 16px;font-size:14px}
+  /* Son işlerimizden */
+  .cases{display:grid;gap:10px}
+  .case{background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:14px;padding:14px 16px}
+  .case-car{display:inline-block;background:var(--dark);color:#fff;font-size:12px;font-weight:800;border-radius:999px;padding:2px 10px;margin-bottom:6px}
+  .case b{display:block;font-size:17px}
+  .case p{margin:4px 0 0;color:var(--muted);font-size:15px}
+  @media (min-width:780px){.svc2{grid-template-columns:1fr 1fr;align-items:start}.cases{grid-template-columns:repeat(3,1fr)}}
+
   /* SSS */
   .faq-wrap{display:grid;gap:22px}
   .faq-group h3{font-size:18px;color:var(--red);margin:0 0 10px;display:flex;align-items:center;gap:8px}
@@ -147,7 +171,7 @@
   .areas{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
   .areas span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
   .usta{display:flex;gap:16px;align-items:center;margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:16px}
-  .usta-ph{flex:none;width:84px;height:84px;border-radius:50%;background:var(--red-l);color:var(--red);display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:800;padding:8px}
+  .usta-ph{flex:none;width:64px;height:64px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-size:30px;font-weight:900;box-shadow:0 4px 0 var(--red-d)}
   .usta p{margin:4px 0 0;color:var(--muted);font-size:15px}
   .usta-grid{display:grid;gap:12px;margin-top:10px}
   .usta-grid .usta{margin-top:0}
@@ -252,7 +276,7 @@
   <div class="wrap hero-grid">
     <div>
       <span class="hand">Arabanız mı nazlandı?</span>
-      <h1>Nazını biz çekeriz.<br>Edremit'in ustası 2010'dan beri.</h1>
+      <h1>Nazını biz çekeriz.<br>Edremit'in ustası 1989'dan beri.</h1>
       <p>Hamidiye'deki atölyemizde arızayı önce cihazla ve kulakla buluyor, sonra tamir ediyoruz.</p>
       <div class="trust"><span style="color:#ffd76a;letter-spacing:2px">★★★★★</span> 5,0 · Google'da 7 yorum</div>
       <div class="hero-actions">
@@ -358,7 +382,7 @@
       </div>
       <ul class="promise-list">
         <li><span class="tick">✓</span><div>Cihazla teşhis<span>OBD ile arıza okuma, tahminle parça değiştirmek yok.</span></div></li>
-        <li><span class="tick">✓</span><div>2010'dan beri aynı yerde<span>16 yıldır Edremit Hamidiye'de.</span></div></li>
+        <li><span class="tick">✓</span><div>1989'dan beri bu işteyiz<span>37 yıllık ustalık.</span></div></li>
         <li><span class="tick">✓</span><div>13 markaya bakıyoruz<span>Renault ve Nissan'dan BMW ve Mercedes'e.</span></div></li>      </ul>
     </div>
   </div>
@@ -370,17 +394,36 @@
     <div class="sec-title center fade">
       <span class="hand">Neresi ağrıyor?</span>
       <h2>Hizmetlerimiz</h2>
-      <p>Bir hizmete dokunun, bizi doğrudan arasın.</p>
+      <p>Bir hizmete dokunun, hangi belirtilerde gelmeniz gerektiğini görün.</p>
     </div>
-    <div class="svc">
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 10h2l1.5-2 2 4 1.5-2H17"/></svg></span><div>Arıza tespiti<small>OBD, motor arıza ışığı</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="7" width="14" height="10" rx="2"/><path d="M18 10h3v4h-3M8 7V4h6v3"/></svg></span><div>Motor onarımı<small>Tıkırtı, manifold, conta</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 3h4v5l3 3v4H7v-4l3-3z"/><path d="M12 15v6"/></svg></span><div>Enjektör<small>Bakım ve tamir</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.7c3 3.6 6 7 6 10.3a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.3z"/></svg></span><div>Periyodik bakım<small>Yağ, filtre, kontrol</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></span><div>Fren<small>Balata, disk, hidrolik</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v4M12 17v4M8 7h8l-1 10H9z"/></svg></span><div>Rotil & süspansiyon<small>Ön takım, amortisör</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></span><div>Tekerlek rulmanı<small>Ses, boşluk, değişim</small></div></a>
-      <a href="tel:+905358162061" class="fade"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><div>Elektrik & akü<small>Marş, şarj, sensör</small></div></a>
+    <div class="svc2">
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 10h2l1.5-2 2 4 1.5-2H17"/></svg></span><span class="st2">Arıza tespiti<small>OBD, motor arıza ışığı</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Motor arıza lambası yandı</li><li>Araç çekişten düştü, gaz yemiyor</li><li>Göstergede bir uyarı ışığı sönmüyor</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="4" y="7" width="14" height="10" rx="2"/><path d="M18 10h3v4h-3M8 7V4h6v3"/></svg></span><span class="st2">Motor onarımı<small>Tıkırtı, manifold, conta</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Motordan tıkırtı ya da vuruntu sesi</li><li>Egzozdan beyaz ya da mavi duman</li><li>Motor yağ eksiltiyor ya da hararet yapıyor</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 3h4v5l3 3v4H7v-4l3-3z"/><path d="M12 15v6"/></svg></span><span class="st2">Enjektör<small>Bakım ve tamir</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Rölantide titreme</li><li>Yakıt tüketimi arttı</li><li>İlk çalıştırmada zorlanma</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2.7c3 3.6 6 7 6 10.3a6 6 0 0 1-12 0c0-3.3 3-6.7 6-10.3z"/></svg></span><span class="st2">Periyodik bakım<small>Yağ, filtre, kontrol</small></span></summary>
+        <div class="si-body"><b>Bu durumlarda gelin:</b><ul><li>Bakım kilometresi geldi ya da göstergede bakım uyarısı var</li><li>Son bakımın üzerinden bir yıl geçti</li><li>Uzun yola ya da tatile çıkacaksınız</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/></svg></span><span class="st2">Fren<small>Balata, disk, hidrolik</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Frenlerken cızırtı ya da metal sürtme sesi</li><li>Fren pedalında titreme</li><li>Frenlerken araç bir yana çekiyor</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v4M12 17v4M8 7h8l-1 10H9z"/></svg></span><span class="st2">Rotil &amp; süspansiyon<small>Ön takım, amortisör</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Çukura girince tıkırtı</li><li>Direksiyonda boşluk hissi</li><li>Lastikler tek taraftan yeniyor</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 4v3M12 17v3M4 12h3M17 12h3"/></svg></span><span class="st2">Tekerlek rulmanı<small>Ses, boşluk, değişim</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Hızlandıkça artan uğultu</li><li>Virajlarda değişen ses</li><li>Tekerlekte boşluk ya da titreme</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+      <details class="si fade"><summary><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></span><span class="st2">Elektrik &amp; akü<small>Marş, şarj, sensör</small></span></summary>
+        <div class="si-body"><b>Bu belirtiler varsa gelin:</b><ul><li>Sabahları araç zor çalışıyor</li><li>Farlar kısık ya da titrek yanıyor</li><li>Akü ya da şarj lambası yanıyor</li></ul><a class="si-call" href="tel:+905358162061">📞 Arayın, bakalım</a></div></details>
+    </div>
+
+    <div class="sec-title fade" style="margin:28px 0 12px">
+      <span class="hand">Atölyeden</span>
+      <h2 style="font-size:clamp(22px,5.5vw,30px)">Son işlerimizden</h2>
+      <p>Google yorumlarında müşterilerimizin anlattığı gerçek işler.</p>
+    </div>
+    <div class="cases">
+      <div class="case fade"><span class="case-car">Toyota Corolla</span><b>Motordan tıkırtı</b><p>Başka ustalar sesin zincirden geldiğini söylemişti. Motora bakınca manifoltta çatlak bulundu; manifolt söküldü, kaynatıldı, oksijen sensörü ve motor temizliği yapıldı.</p></div>
+      <div class="case fade"><span class="case-car">Nissan Juke</span><b>Motor arıza ışığı</b><p>Araç OBD cihazına bağlanıp arıza tespit edildi. Enjektör bakımı ve tamiri yapıldı, ardından periyodik bakımı tamamlandı.</p></div>
+      <div class="case fade"><span class="case-car">Honda Civic</span><b>Ön takımdan ses</b><p>Ön rotiller değiştirildi.</p></div>
     </div>
   </div>
 </section>
@@ -419,17 +462,17 @@
 <section class="local">
   <div class="wrap">
     <div class="sec-title fade"><h2 style="font-size:clamp(22px,5.5vw,30px)">Edremit'te güvenilir oto tamir ve bakım</h2></div>
-    <p class="fade">Erdinç Oto Tamir, 2010'dan beri Edremit Hamidiye'de sürücülere oto tamir ve bakım hizmeti veriyor. OBD cihazıyla arıza tespiti, motor ve enjektör onarımı, fren, rotil ve süspansiyon, tekerlek rulmanı ve periyodik bakım işlerinde aracınızı önce dinliyor, sonra tamir ediyoruz. Edremit merkezin yanı sıra Akçay, Zeytinli, Güre ve Altınoluk'tan gelen sürücülere de hizmet veriyoruz.</p>
-    <div class="areas fade"><span>Edremit merkez</span><span>Hamidiye</span><span>Akçay</span><span>Zeytinli</span><span>Güre</span><span>Altınoluk</span></div>
+    <p class="fade">Erdinç Oto Tamir, 1989'dan beri Edremit Hamidiye'de sürücülere oto tamir ve bakım hizmeti veriyor. OBD cihazıyla arıza tespiti, motor ve enjektör onarımı, fren, rotil ve süspansiyon, tekerlek rulmanı ve periyodik bakım işlerinde aracınızı önce dinliyor, sonra tamir ediyoruz. Edremit merkezin yanı sıra Akçay, Zeytinli, Güre, Altınoluk ve Ayvalık'tan gelen sürücülere de hizmet veriyoruz.</p>
+    <div class="areas fade"><span>Edremit merkez</span><span>Hamidiye</span><span>Akçay</span><span>Zeytinli</span><span>Güre</span><span>Altınoluk</span><span>Ayvalık</span></div>
     <div class="sec-title fade" style="margin:24px 0 0"><span class="hand">Ustalarımızla tanışın</span></div>
     <div class="usta-grid">
       <div class="usta fade">
-        <div class="usta-ph">Usta fotoğrafı</div>
-        <div><b>Hasan Erdinç Çolak</b><a class="usta-tel" href="tel:+905358162061">📞 0535 816 20 61</a><p class="ph">[Ustanın kendi ağzından 1-2 cümle: mesleğe nasıl başladı, işinde neye önem veriyor.]</p></div>
+        <div class="usta-ph" aria-hidden="true">H</div>
+        <div><b>Hasan Erdinç</b><a class="usta-tel" href="tel:+905358162061">📞 0535 816 20 61</a></div>
       </div>
       <div class="usta fade">
-        <div class="usta-ph">Usta fotoğrafı</div>
-        <div><b>Tamer Türker</b><a class="usta-tel" href="tel:+905445248252">📞 0544 524 82 52</a><p class="ph">[Ustanın kendi ağzından 1-2 cümle: mesleğe nasıl başladı, işinde neye önem veriyor.]</p></div>
+        <div class="usta-ph" aria-hidden="true">T</div>
+        <div><b>Tamer</b><a class="usta-tel" href="tel:+905445248252">📞 0544 524 82 52</a></div>
       </div>
     </div>
   </div>
@@ -442,8 +485,8 @@
       <span class="hand">Yolunuz düşsün</span>
       <h2>Bize ulaşın</h2>
       <div class="c-row"><span class="k">📍</span><div><b>Hamidiye, 575. Sk. No:20</b><span>10300 Edremit / Balıkesir</span></div></div>
-      <div class="c-row"><span class="k">📞</span><div><b><a href="tel:+905358162061">0535 816 20 61</a></b><span>Hasan Erdinç Çolak · randevu için arayın</span></div></div>
-      <div class="c-row"><span class="k">📞</span><div><b><a href="tel:+905445248252">0544 524 82 52</a></b><span>Tamer Türker</span></div></div>
+      <div class="c-row"><span class="k">📞</span><div><b><a href="tel:+905358162061">0535 816 20 61</a></b><span>Hasan Erdinç · randevu için arayın</span></div></div>
+      <div class="c-row"><span class="k">📞</span><div><b><a href="tel:+905445248252">0544 524 82 52</a></b><span>Tamer</span></div></div>
       <div class="c-row"><span class="k">🕘</span><div><b>Pazartesi–Cumartesi 08:30–19:00</b><span>Pazar kapalı</span></div></div>
       <a class="btn btn-dark" href="tel:+905358162061">📞 Hemen ara</a>
       <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=39.5987455,27.0021198" target="_blank" rel="noopener">📍 Yol tarifi al</a>
@@ -454,7 +497,7 @@
 
 <footer>
   <span class="hand">Arabanız mı nazlandı? Erdinç'e getirin!</span>
-  © Erdinç Oto Tamir · 2010'dan beri · Hamidiye, 575. Sk. No:20, Edremit / Balıkesir
+  © Erdinç Oto Tamir · 1989'dan beri · Hamidiye, 575. Sk. No:20, Edremit / Balıkesir
 </footer>
 
 <div class="bar">
